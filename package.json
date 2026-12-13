@@ -1,0 +1,51 @@
+{
+  "name": "collabcode",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "CollabCode — private collaborative coding rooms",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node --watch backend/src/server.js",
+    "start": "node backend/src/server.js",
+    "dev:frontend": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "node --test backend/test/*.test.js",
+    "test:e2e": "playwright test",
+    "lesson:notes": "node backend/src/learning-server.js"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.5.8",
+    "better-auth": "^1.7.7",
+    "dotenv": "^18.0.5",
+    "drizzle-orm": "^0.45.3",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.7.0",
+    "helmet": "^8.3.0",
+    "lib0": "^0.2.119",
+    "lucide-react": "^1.49.0",
+    "monaco-editor": "^0.57.0",
+    "pg": "^8.23.1",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "react-router-dom": "^7.18.4",
+    "ws": "^8.22.0",
+    "y-monaco": "^0.1.6",
+    "y-protocols": "^1.0.7",
+    "yjs": "^13.6.33"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@types/ws": "^8.18.2",
+    "@vitejs/plugin-react": "^6.1.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.1"
+  },
+  "overrides": {
+    "dompurify": "3.4.16"
+  }
+}
